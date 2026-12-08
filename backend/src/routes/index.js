@@ -18,12 +18,12 @@ export const configureRoutes = (app) => {
 
   //API routes
   app.use("/auth", auth);
-  app.use("/item", item);
-  app.use("/chat", chat);
-  app.use("/community", community);
-  app.use("/home", home);
-  app.use("/profile", profile);
-  app.use("/notification", notification);
+  app.use("/api/item", item);
+  app.use("/api/chat", chat);
+  app.use("/api/community", community);
+  app.use("/api/home", home);
+  app.use("/api/profile", profile);
+  app.use("/api/notification", notification);
 
   //Connection status endpoint
   app.get("/status", (req, res) => {
